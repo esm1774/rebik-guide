@@ -1120,7 +1120,7 @@ ul,ol{margin:0;padding:0}
             <div class="alg" data-alg="U R U' L' U R' U' L"></div>
             <p class="alg-note">ثبّت الزاوية الصحيحة في الأمام-اليمين-الأعلى. إذا أخطأت في الموضع، ستعمل الخوارزمية لكن النتيجة ستكون مختلفة.</p>
           </div>
-          <div class="callout warn"><span class="ico"><svg viewBox="0 0 24 24" fill="none"><path d="M12 8v5m0 3h.01M12 3l9 16H3l9-16Z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span><div><b>لا تخلط بين المكان والاتجاه:</b> زاوية صفراء للأعلى لكن في المكان الخطأ ليست صحيحة. ابنِ على تطابق الألوان الجانبية.</div></div>
+          <div class="callout warn"><span class="ico"><svg viewBox="0 0 24 24" fill="none"><path d="M12 8v5m0 3h.01M12 3l9 16H3l9-16Z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span><div><b>لا تخلط بين المكان والاتجاه:</b> زاوية صفراء للأعلى لكن في المكان الخطأ ليست صحيحة. ابنِ على تطابق الألوان الجانبية، ولا تنتقل إلى الخطوة 7 قبل أن تصبح الزوايا الأربع في أماكنها.</div></div>
         </div>
       </div>
     </section>
@@ -1152,8 +1152,9 @@ ul,ol{margin:0;padding:0}
           <div class="alg-card emphasis">
             <div class="alg-head"><div class="alg-title"><i></i> توجيه الزاوية الأمامية اليمنى</div><span class="alg-meta">4 MOVES · REPEAT</span></div>
             <div class="alg" data-alg="R' D' R D"></div>
-            <p class="alg-note">أكمل الحركات الأربع دائمًا، حتى لو ظهر الأصفر في المنتصف. لا تتوقف قبل <span class="mono">D</span> الأخيرة.</p>
+            <p class="alg-note">أكمل الحركات الأربع دائمًا، حتى لو ظهر الأصفر في المنتصف. لا تتوقف قبل <span class="mono">D</span> الأخيرة. وتذكّر: <b>D هنا مع عقارب الساعة عند النظر إلى الوجه السفلي من الأسفل</b>، لا من الأمام.</p>
           </div>
+          <div class="callout warn"><span class="ico"><svg viewBox="0 0 24 24" fill="none"><path d="M12 8v5m0 3h.01M12 3l9 16H3l9-16Z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span><div><b>إذا صار الوجه كله أصفر والجوانب غير مرتبة:</b> الخوارزمية لا تغيّر <u>أماكن</u> الزوايا، بل اتجاهها فقط. المشكلة هنا في <b>الخطوة 6</b>: يجب أن تكون الزوايا الأربع في أماكنها قبل توجيهها.</div></div>
           <div class="callout danger"><span class="ico"><svg viewBox="0 0 24 24" fill="none"><path d="M12 8v5m0 3h.01M12 3l9 16H3l9-16Z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span><div><b>أهم قاعدة في الدليل:</b> لا تدِر المكعّب كاملًا بين الزوايا. ثبّت المكعّب في يدك، وحرّك <b>الوجه العلوي U فقط</b>. تدوير المكعّب هو السبب الأول للفشل هنا.</div></div>
           <div class="flow-hint"><span>تذكّر:</span><span class="mono">R' D' R D ← وجّه ← U ← كرر</span></div>
         </div>
