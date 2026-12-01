@@ -556,6 +556,13 @@ ul,ol{margin:0;padding:0}
   .cheat-row .alg{gap:2px}
 }
 
+.trainer-banner{background:var(--ink);color:var(--cream);border-radius:32px;padding:clamp(26px,4vw,40px);display:flex;align-items:center;justify-content:space-between;gap:28px;position:relative;overflow:hidden;box-shadow:var(--shadow)}
+.trainer-banner::before{content:"";position:absolute;width:420px;height:420px;border:1px solid rgba(255,255,255,.12);border-radius:50%;left:-150px;bottom:-240px}
+.trainer-banner .kicker{color:var(--yellow);position:relative;z-index:1}
+.trainer-banner h2{font-size:clamp(24px,3.2vw,36px);line-height:1.45;position:relative;z-index:1}
+.trainer-banner p{font-size:12.5px;color:rgba(248,243,231,.68);line-height:1.9;margin:9px 0 0;max-width:560px;position:relative;z-index:1}
+.trainer-banner .btn{position:relative;z-index:1;flex:none}
+@media(max-width:700px){.trainer-banner{display:block}.trainer-banner .btn{margin-top:18px}}
 /* ---------- print ---------- */
 @media print{
   @page{size:A4;margin:12mm 12mm 14mm}
@@ -674,6 +681,7 @@ ul,ol{margin:0;padding:0}
       <a href="#basics">الأساسيات</a>
       <a href="#notation">لغة الحركات</a>
       <a href="#steps">الخطوات السبع</a>
+      <a href="trainer.html">تدرّب للحفظ</a>
       <a href="#cheatsheet">ورقة الحركات</a>
       <a href="#tips">نصائح</a>
     </div>
@@ -1162,6 +1170,19 @@ ul,ol{margin:0;padding:0}
         </div>
       </div>
     </section>
+  </div>
+</section>
+
+<section class="section" id="trainer-cta" style="padding-top:0;padding-bottom:76px">
+  <div class="wrap">
+    <div class="trainer-banner">
+      <div>
+        <div class="kicker" style="color:var(--yellow)">تدريب / حفظ</div>
+        <h2>لا تحفظ الحروف…<br>تدرّب على تذكّرها.</h2>
+        <p>سبع خوارزميات فقط. استخدم البطاقات والاختبار وبناء التسلسل حتى تحل المكعّب دون النظر إلى الورقة.</p>
+      </div>
+      <a class="btn btn-yellow" href="trainer.html">افتح مدرّب الحفظ <svg width="15" height="15" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M19 12H5M11 18l-6-6 6-6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+    </div>
   </div>
 </section>
 
